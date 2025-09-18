@@ -1,0 +1,20 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "State trong ReactJS",
+      "image": "https://s3-sgn09.fptcloud.com/codelearnstorage/Upload/Blog/react-js-co-ban-phan-1-63738082145.3856.jpg",
+      "date": "2024-03-04",
+      "status": "published",
+      "content": "Nội dung bài viết về State trong ReactJS..."
+    },
+    {
+      "id": "2",
+      "title": "Tổng quan về ReactJS",
+      "image": "https://s3-sgn09.fptcloud.com/codelearnstorage/Upload/Blog/react-js-co-ban-phan-1-63738082145.3856.jpg",
+      "date": "2024-03-03",
+      "status": "published",
+      "content": "Tổng quan về ReactJS..."
+    }
+  ]
+}
